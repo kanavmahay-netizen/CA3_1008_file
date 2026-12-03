@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/kanavmahay-netizen/CA3_1008_file/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/kanavmahay-netizen/CA3_1008_file/tree/master/0283-move-zeroes) |
 | [1512-number-of-good-pairs](https://github.com/kanavmahay-netizen/CA3_1008_file/tree/master/1512-number-of-good-pairs) |
+| [1929-concatenation-of-array](https://github.com/kanavmahay-netizen/CA3_1008_file/tree/master/1929-concatenation-of-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -55,4 +56,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1512-number-of-good-pairs](https://github.com/kanavmahay-netizen/CA3_1008_file/tree/master/1512-number-of-good-pairs) |
+## Simulation
+|  |
+| ------- |
+| [1929-concatenation-of-array](https://github.com/kanavmahay-netizen/CA3_1008_file/tree/master/1929-concatenation-of-array) |
 <!---LeetCode Topics End-->
