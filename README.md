@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/kanavmahay-netizen/CA3_1008_file/tree/master/0268-missing-number) |
 | [0412-fizz-buzz](https://github.com/kanavmahay-netizen/CA3_1008_file/tree/master/0412-fizz-buzz) |
 | [1512-number-of-good-pairs](https://github.com/kanavmahay-netizen/CA3_1008_file/tree/master/1512-number-of-good-pairs) |
+| [2469-convert-the-temperature](https://github.com/kanavmahay-netizen/CA3_1008_file/tree/master/2469-convert-the-temperature) |
 ## Binary Search
 |  |
 | ------- |
