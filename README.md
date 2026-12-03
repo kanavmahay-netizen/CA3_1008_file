@@ -9,11 +9,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0238-product-of-array-except-self](https://github.com/kanavmahay-netizen/CA3_1008_file/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/kanavmahay-netizen/CA3_1008_file/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/kanavmahay-netizen/CA3_1008_file/tree/master/0283-move-zeroes) |
+| [1512-number-of-good-pairs](https://github.com/kanavmahay-netizen/CA3_1008_file/tree/master/1512-number-of-good-pairs) |
 ## Hash Table
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/kanavmahay-netizen/CA3_1008_file/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/kanavmahay-netizen/CA3_1008_file/tree/master/0268-missing-number) |
+| [1512-number-of-good-pairs](https://github.com/kanavmahay-netizen/CA3_1008_file/tree/master/1512-number-of-good-pairs) |
 ## Sorting
 |  |
 | ------- |
@@ -27,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/kanavmahay-netizen/CA3_1008_file/tree/master/0268-missing-number) |
+| [1512-number-of-good-pairs](https://github.com/kanavmahay-netizen/CA3_1008_file/tree/master/1512-number-of-good-pairs) |
 ## Binary Search
 |  |
 | ------- |
@@ -48,4 +51,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/kanavmahay-netizen/CA3_1008_file/tree/master/0121-best-time-to-buy-and-sell-stock) |
+## Counting
+|  |
+| ------- |
+| [1512-number-of-good-pairs](https://github.com/kanavmahay-netizen/CA3_1008_file/tree/master/1512-number-of-good-pairs) |
 <!---LeetCode Topics End-->
